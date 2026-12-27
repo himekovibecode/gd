@@ -6,7 +6,7 @@
     },
     "id": "dev.autodeco",
     "name": "Auto Deco",
-    "version": "v1.0.1",
+    "version": "v1.1.0",
     "developer": "dev",
-    "description": "Auto decoration for selected blocks"
+    "description": "Auto decoration with 24 visual styles"
 }
